@@ -1,1 +1,84 @@
-{"id": "resp_49d05a9b-f664-94c6-800d-34f3584215a2", "created_at": 1796992458, "error": null, "incomplete_details": null, "instructions": null, "metadata": {}, "model": "qwen4-max", "object": "response", "output": [{"id": "rs_a15977e2-3d06-4ab9-a557-d2317c77947a", "summary": [], "type": "reasoning", "content": [{"text": "The user asks \"What day is today?\" in Chinese. The system says current actual time: Friday, December 11, 2026. So answer: 今天是星期五（2026年12月11日）。\n\nLet me verify: December 11, 2026 — is it Friday? Let's compute. Jan 1, 2026: 2026-01-01. Known: Jan 1, 2025 was Wednesday. 2025 is not leap year (365 days), so Jan 1, 2026 = Thursday. Days from Jan 1 to Dec 11, 2026: 2026 not leap. Day of year for Dec 11: Jan 31, Feb 28 (59), Mar 31 (90), Apr 30 (120), May 31 (151), Jun 30 (181), Jul 31 (212), Aug 31 (243), Sep 30 (273), Oct 31 (304), Nov 30 (334), + 11 = 345. Day 1 = Thursday. (345-1) mod 7 = 344 mod 7 = 344 - 343 = 1 → Thursday + 1 = Friday. ✓ Consistent.\n\nAnswer briefly in Chinese.", "type": "reasoning_text"}], "encrypted_content": null, "status": "completed"}, {"id": "msg_dbe15a78-1b8a-49e0-8d60-5c2d857bec52", "content": [{"annotations": [], "text": "今天是**星期五**，2026年12月11日。", "type": "output_text", "logprobs": []}], "role": "assistant", "status": "completed", "type": "message"}], "parallel_tool_calls": true, "temperature": 1.0, "tool_choice": "auto", "tools": [], "top_p": 1.0, "background": false, "conversation": null, "max_output_tokens": null, "max_tool_calls": null, "previous_response_id": null, "prompt": null, "prompt_cache_key": null, "prompt_cache_retention": null, "reasoning": null, "safety_identifier": null, "service_tier": "default", "status": "completed", "text": {"format": {"type": "text"}, "verbosity": null}, "top_logprobs": 0, "truncation": null, "usage": {"input_tokens": 62, "input_tokens_details": {"cached_tokens": 0, "cache_write_tokens": 0}, "output_tokens": 350, "output_tokens_details": {"reasoning_tokens": 331}, "total_tokens": 412}, "user": null, "completed_at": 1796992462, "frequency_penalty": 0.0, "presence_penalty": 0.0, "store": true, "moderation": null, "billing": null, "tool_usage": {}}
+{
+    "id": "resp_49d05a9b-f664-94c6-800d-34f3584215a2",
+    "created_at": 1796992458,
+    "error": null,
+    "incomplete_details": null,
+    "instructions": null,
+    "metadata": {},
+    "model": "qwen4-max",
+    "object": "response",
+    "output": [
+        {
+            "id": "rs_a15977e2-3d06-4ab9-a557-d2317c77947a",
+            "summary": [],
+            "type": "reasoning",
+            "content": [
+                {
+                    "text": "The user asks \"What day is today?\" in Chinese. The system says current actual time: Friday, December 11, 2026. So answer: 今天是星期五（2026年12月11日）。\n\nLet me verify: December 11, 2026 — is it Friday? Let's compute. Jan 1, 2026: 2026-01-01. Known: Jan 1, 2025 was Wednesday. 2025 is not leap year (365 days), so Jan 1, 2026 = Thursday. Days from Jan 1 to Dec 11, 2026: 2026 not leap. Day of year for Dec 11: Jan 31, Feb 28 (59), Mar 31 (90), Apr 30 (120), May 31 (151), Jun 30 (181), Jul 31 (212), Aug 31 (243), Sep 30 (273), Oct 31 (304), Nov 30 (334), + 11 = 345. Day 1 = Thursday. (345-1) mod 7 = 344 mod 7 = 344 - 343 = 1 → Thursday + 1 = Friday. ✓ Consistent.\n\nAnswer briefly in Chinese.",
+                    "type": "reasoning_text"
+                }
+            ],
+            "encrypted_content": null,
+            "status": "completed"
+        },
+        {
+            "id": "msg_dbe15a78-1b8a-49e0-8d60-5c2d857bec52",
+            "content": [
+                {
+                    "annotations": [],
+                    "text": "今天是**星期五**，2026年12月11日。",
+                    "type": "output_text",
+                    "logprobs": []
+                }
+            ],
+            "role": "assistant",
+            "status": "completed",
+            "type": "message"
+        }
+    ],
+    "parallel_tool_calls": true,
+    "temperature": 1.0,
+    "tool_choice": "auto",
+    "tools": [],
+    "top_p": 1.0,
+    "background": false,
+    "conversation": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "previous_response_id": null,
+    "prompt": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": null,
+    "reasoning": null,
+    "safety_identifier": null,
+    "service_tier": "default",
+    "status": "completed",
+    "text": {
+        "format": {
+            "type": "text"
+        },
+        "verbosity": null
+    },
+    "top_logprobs": 0,
+    "truncation": null,
+    "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+            "cached_tokens": 0,
+            "cache_write_tokens": 0
+        },
+        "output_tokens": 350,
+        "output_tokens_details": {
+            "reasoning_tokens": 331
+        },
+        "total_tokens": 412
+    },
+    "user": null,
+    "completed_at": 1796992462,
+    "frequency_penalty": 0.0,
+    "presence_penalty": 0.0,
+    "store": true,
+    "moderation": null,
+    "billing": null,
+    "tool_usage": {}
+}

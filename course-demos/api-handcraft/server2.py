@@ -8,8 +8,6 @@ profile = {
 
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
-        print(self.headers)
-        print(self.client_address)
         if self.path == "/api/profile":
             self.send_response(200)
             self.send_header("Content-Type", "application/json; charset=utf-8")

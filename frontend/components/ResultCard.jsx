@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import { animate, scrambleText } from "animejs";
 
-export default function ResultCard({ result }) {
+export default function ResultCard({ result, onOpenHistory }) {
   const cardRef = useRef(null);
   const scoreRef = useRef(null);
 
@@ -15,7 +15,6 @@ export default function ResultCard({ result }) {
   const label = result ? result.label : "偏积极";
 
   useEffect(() => {
-    // 卡片自己淡入：.card 默认 opacity:0，这张卡负责把自己显出来
     animate(cardRef.current, {
       opacity: [0, 1],
       translateY: [24, 0],
@@ -31,9 +30,15 @@ export default function ResultCard({ result }) {
 
   return (
     <article ref={cardRef} className="panel panel-half lab-panel result-panel card">
-      <div className="panel-heading">
-        <p className="section-kicker">结果区</p>
-        <h3>分析结果</h3>
+      <div className="panel-heading panel-heading-row">
+        <div>
+          <p className="section-kicker">结果区</p>
+          <h3>分析结果</h3>
+        </div>
+        {/* 新增：打开历史弹窗 */}
+        <button type="button" className="ghost-button" onClick={onOpenHistory}>
+          历史记录
+        </button>
       </div>
       <div className="result-stack">
         <div className="result-item">

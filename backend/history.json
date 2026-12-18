@@ -1,0 +1,23 @@
+[
+  {
+    "text": "今晚夜色真美",
+    "score": 0.93,
+    "label": "偏积极",
+    "pinyin": "jīn wǎn yè sè zhēn měi",
+    "created_at": "2026-12-13T14:15:13+00:00"
+  },
+  {
+    "text": "北京烤鸭真好吃",
+    "score": 0.68,
+    "label": "偏积极",
+    "pinyin": "běi jīng kǎo yā zhēn hǎo chī",
+    "created_at": "2026-12-13T14:15:22+00:00"
+  },
+  {
+    "text": "生活没有答案，每一天都值得认真感受",
+    "score": 0.98,
+    "label": "偏积极",
+    "pinyin": "shēng huó méi yǒu dá àn ， měi yī tiān dōu zhí de rèn zhēn gǎn shòu",
+    "created_at": "2026-12-13T14:17:01+00:00"
+  }
+]

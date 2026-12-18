@@ -3,7 +3,7 @@ from pydantic import BaseModel
 from fastapi.middleware.cors import CORSMiddleware
 from pypinyin import pinyin, lazy_pinyin, Style
 from snownlp import SnowNLP
-import json
+from storage import save_record, get_history
 from datetime import datetime, timezone
 
 app = FastAPI()
@@ -40,21 +40,6 @@ def score_label(score):
     else:
         return "中性"
 
-HISTORY_FILE = "history.json"
-
-def load_history():
-    try:
-        with open(HISTORY_FILE, "r", encoding="utf-8") as f:
-            return json.load(f)
-    except FileNotFoundError:
-        return []
-
-def save_record(record):
-    records = load_history()
-    records.append(record)
-    with open(HISTORY_FILE, "w", encoding="utf-8") as f:
-        json.dump(records, f, ensure_ascii=False, indent=2)
-
 
 @app.get("/api/profile")
 def get_profile():
@@ -82,6 +67,4 @@ def analyze(req: AnalyzeRequest):
 
 @app.get("/api/history")
 def history():
-    records = load_history()
-    records.reverse()   # 倒序：最新加入排最前面 
-    return records[:2]        # 只留最近 2 条
+    return get_history(3)

@@ -19,5 +19,19 @@
     "label": "偏积极",
     "pinyin": "shēng huó méi yǒu dá àn ， měi yī tiān dōu zhí de rèn zhēn gǎn shòu",
     "created_at": "2026-12-13T14:17:01+00:00"
+  },
+  {
+    "text": "今晚夜色真美",
+    "score": 0.93,
+    "label": "偏积极",
+    "pinyin": "jīn wǎn yè sè zhēn měi",
+    "created_at": "2026-12-18T13:40:44+00:00"
+  },
+  {
+    "text": "这牛肉面不好吃",
+    "score": 0.76,
+    "label": "偏积极",
+    "pinyin": "zhè niú ròu miàn bù hǎo chī",
+    "created_at": "2026-12-18T13:40:54+00:00"
   }
 ]

@@ -5,12 +5,14 @@ import { useState } from "react";
 export default function InputCard({ onResult }) {
   const [text, setText] = useState("今天的风很轻，适合把脑海里的想法慢慢写下来。");
   const [error, setError] = useState("");
+  const API = process.env.NEXT_PUBLIC_API_BASE_URL;
+
 
   async function handleAnalyze() {
     setError("");
 
     try {
-      const res = await fetch("http://localhost:8000/api/analyze", {
+      const res = await fetch(`${API}/api/analyze`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ text }),

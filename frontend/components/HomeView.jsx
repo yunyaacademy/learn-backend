@@ -9,11 +9,12 @@ import { home } from "../data/site.js";
 
 export default function HomeView() {
   const [data, setData] = useState(home);
+  const API = process.env.NEXT_PUBLIC_API_BASE_URL;
 
   useEffect(() => {
     async function loadProfile() {
       try {
-        const res = await fetch("http://localhost:8000/api/profile");
+        const res = await fetch(`${API}/api/profile`);
         if (!res.ok) {
           throw new Error(`主页数据加载失败：${res.status}`);
         }
